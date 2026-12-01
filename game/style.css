@@ -1,0 +1,64 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: #7ec850;
+  background: linear-gradient(#8fd3f4 0%, #a8e063 55%, #7ec850 100%);
+  color: #2d3319;
+  min-height: 100vh;
+}
+#app { max-width: 1280px; margin: 0 auto; padding: 10px 14px 14px; }
+#topbar {
+  display: flex; align-items: center; gap: 16px;
+  background: #fff8e1; border: 3px solid #6b4f2a; border-radius: 12px;
+  padding: 8px 14px; margin-bottom: 10px;
+}
+#title { font-size: 26px; font-weight: bold; color: #4a7c23; white-space: nowrap; }
+#calendar { display: flex; gap: 2px; flex: 1; justify-content: center; }
+#calendar .cal-day {
+  width: 22px; height: 22px; border-radius: 5px; text-align: center;
+  font-size: 11px; line-height: 22px; font-weight: bold; color: #fff;
+  background: #b7d977; opacity: 0.75;
+}
+#calendar .cal-day.spring { background: #7bc043; }
+#calendar .cal-day.summer { background: #f4a623; }
+#calendar .cal-day.autumn { background: #d2691e; }
+#calendar .cal-day.winter { background: #5b8dd9; }
+#calendar .cal-day.today { outline: 3px solid #fff; outline-offset: -1px; opacity: 1; transform: scale(1.25); }
+#calendar .cal-day.past { opacity: 0.35; }
+#stats { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+#coins { font-size: 20px; font-weight: bold; color: #8a6d00; }
+#day-label { font-size: 16px; font-weight: bold; }
+#next-day {
+  font-size: 16px; font-weight: bold; padding: 8px 14px; cursor: pointer;
+  background: #4a3b8c; color: #fff; border: 2px solid #2d2360; border-radius: 10px;
+}
+#next-day:hover { background: #5d4aa8; }
+#middle { display: flex; gap: 10px; }
+#garden {
+  display: block; border: 3px solid #6b4f2a; border-radius: 12px;
+  background: #8a5a2b; cursor: crosshair; flex: 0 0 auto;
+}
+#side {
+  flex: 1; background: #fff8e1; border: 3px solid #6b4f2a; border-radius: 12px;
+  padding: 12px 14px; min-width: 220px;
+}
+#side h2 { font-size: 18px; color: #4a7c23; margin: 6px 0 8px; }
+#harvest-list { list-style: none; min-height: 96px; }
+#harvest-list li { font-size: 15px; padding: 3px 0; border-bottom: 1px dashed #c9b458; }
+#harvest-total { font-weight: bold; margin-top: 6px; color: #8a6d00; }
+#help { margin-left: 18px; font-size: 14px; line-height: 1.5; }
+#message { margin-top: 12px; font-size: 15px; font-weight: bold; color: #b3541e; min-height: 22px; }
+#toolbar {
+  display: flex; gap: 14px; align-items: stretch;
+  background: #fff8e1; border: 3px solid #6b4f2a; border-radius: 12px;
+  padding: 10px 14px; margin-top: 10px;
+}
+#tools { display: flex; flex-direction: column; gap: 6px; }
+.tool, .seed-btn {
+  font-size: 15px; font-weight: bold; padding: 8px 12px; cursor: pointer;
+  background: #fdf6d8; border: 2px solid #6b4f2a; border-radius: 10px; color: #2d3319;
+}
+.tool.selected, .seed-btn.selected { background: #ffd54f; border-color: #b3541e; outline: 3px solid #ff8c42; }
+.seed-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+#seeds { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.seed-btn small { display: block; font-size: 11px; font-weight: normal; color: #6b5a2a; }

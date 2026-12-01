@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunny Acres — a gardening game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="title">🌻 Sunny Acres</div>
+    <div id="calendar" title="Season calendar"></div>
+    <div id="stats">
+      <span id="coins">🪙 40</span>
+      <span id="day-label">Day 1 · Spring</span>
+      <button id="next-day" title="End the day (Space)">🌙 Next Day</button>
+    </div>
+  </header>
+  <div id="middle">
+    <canvas id="garden" width="960" height="600"></canvas>
+    <aside id="side">
+      <h2>Harvest Basket</h2>
+      <ul id="harvest-list"></ul>
+      <div id="harvest-total">Sold: 0 🪙</div>
+      <h2>How to play</h2>
+      <ol id="help">
+        <li>Pick a seed below, click a bed to plant.</li>
+        <li>Pick the watering can, click a bed to water it.</li>
+        <li>Watered crops grow overnight. Click a ripe crop to harvest.</li>
+        <li>Harvest sells for coins — buy more seeds!</li>
+        <li>Each crop loves one season: plant it then for +1 yield.</li>
+      </ol>
+      <div id="message"></div>
+    </aside>
+  </div>
+  <footer id="toolbar">
+    <div id="tools">
+      <button class="tool" data-tool="can" title="Watering can (W)">💧 Watering Can</button>
+      <button class="tool" data-tool="shovel" title="Shovel — clear a bed (X)">🪓 Shovel</button>
+    </div>
+    <div id="seeds"></div>
+  </footer>
+</div>
+<script src="js/crops.js"></script>
+<script src="js/seasons.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
